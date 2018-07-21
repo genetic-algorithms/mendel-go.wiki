@@ -1,4 +1,54 @@
 ![mendel-go banner](https://github.com/genetic-algorithms/mendel-go/blob/master/docs/images/evolution1-cropped.jpeg)
 
+# Mendel's Accountant Genetic Macroevolution Simulation
 
-Welcome to the mendel-go wiki!
+[Mendel](https://en.wikipedia.org/wiki/Gregor_Mendel)'s Accountant is a genetic mutation tracking program used to simulate and study macroevolution in a biologically realistic way.
+It models genetic change over time by tracking each mutation that enters the simulated population from generation to generation
+to the end of the simulation.
+The software models each individual in the population, including their chromosomes, linkage blocks, and deleterious, favorable, and neutral mutations.
+It supports several different models for mutation rate, mutation fitness distribution, selection, chromosome crossover, and population growth that are used in the
+genetics field. The Mendel simulation also supports input parameters for many realistic genetic factors, including: reproduction rate, percentage of favorable,
+deleterious and near-neutral mutations, fitness magnitude of mutations, selection noise, genome size, population size, and number of generations.
+Mendel has been optimized to be able to simulate billions of mutations over 1000's of generations.
+
+## Installing and Running Mendel
+
+### Installing Mendel on RPM-Based Linux
+
+Amazon Linux, Fedora, CentOS, RHEL:
+
+- Download the [latest RPM gz file](../../releases).
+- Copy it to the system you want to run it on.
+- `gunzip mendel-go-*.x86_64.rpm.gz`
+- yum install mendel-go-*.x86_64.rpm
+
+### Installing Mendel on Mac OS X
+
+A [homebrew](https://brew.sh/) package is coming soon...
+
+### Installing Mendel on Debian-Based Linux
+
+Debian, Ubuntu, etc.
+
+This package can be created if there is interest. Add your +1 to this [issue](../../issues/1)
+
+### Running Mendel
+
+For your first run, use the short case input file provided:
+
+```
+mendel-go -f /usr/local/share/mendel-go/mendel-short.ini
+```
+
+This will produce results data files in `test/output/short/`. To view the plots of the data files, see the next section.
+
+### Viewing Mendel Plot Files
+
+A data visualization component is being added to mendel and it will be automatically installed and started when you install the mendel package. Check back here in a few weeks.
+
+In the mean time, you can view the mendel plot files using the external program [SPC](https://github.com/whbrewer/spc). See ??.
+
+## Problems, Questions, Feature Requests?
+
+- If you run into a problem using mendel, [open an issue](../../issues).
+- 
