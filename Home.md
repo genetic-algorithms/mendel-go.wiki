@@ -17,7 +17,7 @@ Mendel has been optimized to be able to simulate billions of mutations over 1000
 
 Amazon Linux, Fedora, CentOS, RHEL:
 
-- Download the [latest RPM gz file](../../releases).
+- Download the [latest RPM gz file](../releases).
 - Copy it to the system you want to run it on.
 - `gunzip mendel-go-*.x86_64.rpm.gz`
 - yum install mendel-go-*.x86_64.rpm
@@ -30,7 +30,7 @@ A [homebrew](https://brew.sh/) package is coming soon...
 
 Debian, Ubuntu, etc.
 
-This package can be created if there is interest. Add your +1 to this [issue](../../issues/1)
+This package can be created if there is interest. Add your +1 to this [issue](../issues/1)
 
 ### Running Mendel
 
@@ -52,6 +52,6 @@ In the mean time, you can view the mendel plot files using the external program 
 
 ## Problems, Questions, Feature Requests?
 
-- If you run into a problem using mendel, [open an issue](../../issues/new).
-- If you have questions, our preferred method of discussion is our [GeneticEntropy Slack workspace](https://geneticentropy.slack.com). If you are on [slack](https://slack.com/) too, [open an issue](../../issues/new) asking to be invited to our slack workspace. Otherwise just ask your question in an [issue](../../issues/new).
-- If you would like to help improve mendel, first see [README.md](../../README.md) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
+- If you run into a problem using mendel, [open an issue](../issues/new).
+- If you have questions, our preferred method of discussion is our [GeneticEntropy Slack workspace](https://geneticentropy.slack.com). If you are on [slack](https://slack.com/) too, [open an issue](../issues/new) asking to be invited to our slack workspace. Otherwise just ask your question in an [issue](../issues/new).
+- If you would like to help improve mendel, first see [README.md](../README.md) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
