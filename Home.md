@@ -46,9 +46,12 @@ This will produce results data files in `test/output/short/`. To view the plots 
 
 A data visualization component is being added to mendel and it will be automatically installed and started when you install the mendel package. Check back here in a few weeks.
 
-In the mean time, you can view the mendel plot files using the external program [SPC](https://github.com/whbrewer/spc). See ??.
+In the mean time, you can view the mendel plot files using the external program [SPC](https://github.com/whbrewer/spc):
+
+- to be filled...
 
 ## Problems, Questions, Feature Requests?
 
-- If you run into a problem using mendel, [open an issue](../../issues).
-- 
+- If you run into a problem using mendel, [open an issue](../../issues/new).
+- If you have questions, our preferred method of discussion is our [GeneticEntropy Slack workspace](https://geneticentropy.slack.com). If you are on [slack](https://slack.com/) too, [open an issue](../../issues/new) asking to be invited to our slack workspace. Otherwise just ask your question in an [issue](../../issues/new).
+- If you would like to help improve mendel, first see [README.md](../../README.md) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
