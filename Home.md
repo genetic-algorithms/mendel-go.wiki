@@ -52,6 +52,6 @@ In the mean time, you can view the mendel plot files using the external program 
 
 ## Problems, Questions, Feature Requests?
 
-- If you run into a problem using mendel, [open an issue](../issues/new).
+- If you run into a problem using mendel, or would like to request a new feature, [open an issue](../issues/new).
 - If you have questions, our preferred method of discussion is our [GeneticEntropy Slack workspace](https://geneticentropy.slack.com). If you are on [slack](https://slack.com/) too, [open an issue](../issues/new) asking to be invited to our slack workspace. Otherwise just ask your question in an [issue](../issues/new).
-- If you would like to help improve mendel, first see [README.md](../README.md) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
+- If you would like to help improve mendel, first see [README.md](../) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
