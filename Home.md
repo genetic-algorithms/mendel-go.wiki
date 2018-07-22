@@ -17,14 +17,17 @@ Mendel has been optimized to be able to simulate billions of mutations over 1000
 
 Amazon Linux, Fedora, CentOS, RHEL:
 
-- Download the [latest RPM gz file](../releases).
+- Download the [latest rpm.gz file](../releases/latest).
 - Copy it to the system you want to run it on.
 - `gunzip mendel-go-*.x86_64.rpm.gz`
 - yum install mendel-go-*.x86_64.rpm
 
 ### Installing Mendel on Mac OS X
 
-A [homebrew](https://brew.sh/) package is coming soon...
+- Download the [latest pkg.zip file](../releases/latest).
+- Copy it to the system you want to run it on.
+- `unzip mendel-go-*.pkg.zip`
+- To install it, either double-click on `mendel-go-*.pkg` in Finder, or run: `sudo installer -pkg mendel-go-*.pkg -target '/Volumes/Macintosh HD'`
 
 ### Installing Mendel on Debian-Based Linux
 
@@ -34,7 +37,7 @@ This package can be created if there is interest. Add your +1 to this [issue](..
 
 ### Running Mendel
 
-For your first run, use the short case input file provided:
+Once Mendel is installed, for your first run, use the short case input file provided:
 
 ```
 mendel-go -f /usr/local/share/mendel-go/mendel-short.ini
@@ -46,9 +49,7 @@ This will produce results data files in `test/output/short/`. To view the plots 
 
 A data visualization component is being added to mendel and it will be automatically installed and started when you install the mendel package. Check back here in a few weeks.
 
-In the mean time, you can view the mendel plot files using the external program [SPC](https://github.com/whbrewer/spc):
-
-- to be filled...
+In the mean time, you can view the mendel plot files by installing the external program [SPC](https://github.com/whbrewer/spc), and running mendel-go in that.
 
 ## Problems, Questions, Feature Requests?
 
