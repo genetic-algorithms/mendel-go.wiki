@@ -52,7 +52,7 @@ A data visualization component is being added to Mendel. When complete, it will 
 **In the mean time**, you can view the Mendel plot files using this process:
 
 - [SPC](https://github.com/whbrewer/spc) is an open source platform for running scientific programs and visualization the output, and it supports Mendel. You can sign up for an account on the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580). Once there:
-    - Click Sign Up, fill in the values (and remember them), and click Sign Up again.
+    - Click SIGN UP, fill in the values (and remember them), and click REGISTER.
     - Click the orange INSTALLED button, scroll down to `mendel_go` (not `mendel`), and ACTIVATE just below it.
     - Click on the APPS button at the top.
 - At this point, you can run very small test runs (this public machine has very limited resources) by:
@@ -60,6 +60,18 @@ A data visualization component is being added to Mendel. When complete, it will 
     - Fill in the desired input values. Do not set Population size greater than `1000` or Generations greater than `200`.
     - Click CONTINUE, then EXECUTE.
     - When the job is complete, click PLOT at the bottom to view the various plots.
+- When you are ready to run larger jobs:
+    - Go back to the system you installed the Mendel package on using the instructions in [Installing and Running Mendel](#installing-and-running-mendel).
+    - Copy the sample input file `/usr/local/share/mendel-go/mendel-short.ini` to a file like `~/my-mendel.ini`.
+    - Edit `~/my-mendel.ini` to have the input parameters you want for your run. (To see all of the possible input parameters and their descriptions, look at `/usr/local/share/mendel-go/mendel-defaults.ini`.)
+    - Run mendel-go with these flags: `mendel-go -f ~/my-mendel.ini -u <spc-username>` (where <spc-username> is the username you specified when you registered at the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580).
+    - The `-u <spc-username>` flag causes mendel-go to create a zip file of the run's data files that can be imported into SPC. The exact location and name of the zip file created will be in the last line of output.
+    - Copy this zip file to your laptop.
+    - Back on your laptop, browse to the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580)
+    - Click on JOBS at the top and then IMPORT ZIP.
+    - In the file chooser, navigate to your zip file and double-click on it.
+    - This will cause a new job to be added to the top of the job list. Click on that job and then click PLOT at the bottom.
+    - Click on any of the link on the right under `Available Plots` to see that plot.
 
 ## Problems, Questions, Feature Requests?
 
