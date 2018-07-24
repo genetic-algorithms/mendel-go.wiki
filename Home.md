@@ -47,9 +47,19 @@ This will produce results data files in `test/output/short/`. To view the plots 
 
 ### Viewing Mendel Plot Files
 
-A data visualization component is being added to mendel and it will be automatically installed and started when you install the mendel package. Check back here in a few weeks.
+A data visualization component is being added to Mendel. When complete, it will be automatically installed and started when you install the mendel-go package. Check back here in a few weeks.
 
-In the mean time, you can view the mendel plot files by installing the external program [SPC](https://github.com/whbrewer/spc), and running mendel-go in that.
+**In the mean time**, you can view the Mendel plot files using this process:
+
+- [SPC](https://github.com/whbrewer/spc) is an open source platform for running scientific programs and visualization the output, and it supports Mendel. You can sign up for an account on the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580). Once there:
+    - Click Sign Up, fill in the values (and remember them), and click Sign Up again.
+    - Click the orange INSTALLED button, scroll down to `mendel_go` (not `mendel`), and ACTIVATE just below it.
+    - Click on the APPS button at the top.
+- At this point, you can run very small test runs (this public machine has very limited resources) by:
+    - Click on `mendel_go` in the Activated list.
+    - Fill in the desired input values. Do not set Population size greater than `1000` or Generations greater than `200`.
+    - Click CONTINUE, then EXECUTE.
+    - When the job is complete, click PLOT at the bottom to view the various plots.
 
 ## Problems, Questions, Feature Requests?
 
