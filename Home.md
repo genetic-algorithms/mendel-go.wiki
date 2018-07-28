@@ -51,7 +51,7 @@ A data visualization component is being added to Mendel. When complete, it will 
 
 **In the mean time**, you can view the Mendel plot files using this process:
 
-- [SPC](https://github.com/whbrewer/spc) is an open source platform for running scientific programs and visualization the output, and it supports Mendel. You can sign up for an account on the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580). Once there:
+- [SPC](https://github.com/whbrewer/spc) is an open source platform for running scientific programs and visualizing the output, and it supports Mendel. You can sign up for an account on the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580). Once there:
     - Click SIGN UP, fill in the values (and remember them), and click REGISTER.
     - Click the orange INSTALLED button, scroll down to `mendel_go` (not `mendel`), and ACTIVATE just below it.
     - Click on the APPS button at the top.
