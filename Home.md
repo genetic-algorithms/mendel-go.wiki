@@ -20,7 +20,7 @@ Amazon Linux, Fedora, CentOS, RHEL:
 - Download the [latest rpm.gz file](../releases/latest).
 - Copy it to the system you want to run it on.
 - `gunzip mendel-go-*.x86_64.rpm.gz`
-- `yum install mendel-go-*.x86_64.rpm`
+- `sudo yum install mendel-go-*.x86_64.rpm`
 
 ### Installing Mendel on Mac OS X
 
