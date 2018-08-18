@@ -77,4 +77,6 @@ A data visualization component is being added to Mendel. When complete, it will 
 
 - If you run into a problem using mendel, or would like to request a new feature, [open an issue](../issues/new).
 - If you have questions, our preferred method of discussion is our [GeneticEntropy Slack workspace](https://geneticentropy.slack.com). If you are on [slack](https://slack.com/) too, [open an issue](../issues/new) asking to be invited to our slack workspace. Otherwise just ask your question in an [issue](../issues/new).
-- If you would like to help improve mendel, first see [README.md](../) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
+
+## Developers Welcome!
+If you would like to help improve mendel, first see [README.md](../) to build & test mendel from source, and then request to be invited to our slack workspace (see above).
