@@ -21,6 +21,7 @@ Amazon Linux, Fedora, CentOS, RHEL:
 - Copy it to the system you want to run it on.
 - `gunzip mendel-go-*.x86_64.rpm.gz`
 - `sudo yum install mendel-go-*.x86_64.rpm`
+- This will put `mendel-go` in `/usr/local/bin/` (ensure that is in your path)
 
 ### Installing Mendel on Mac OS X
 
@@ -28,6 +29,7 @@ Amazon Linux, Fedora, CentOS, RHEL:
 - Copy it to the system you want to run it on.
 - `unzip mendel-go-*.pkg.zip`
 - To install it, either double-click on `mendel-go-*.pkg` in Finder, or run: `sudo installer -pkg mendel-go-*.pkg -target '/Volumes/Macintosh HD'`
+- This will put `mendel-go` in `/usr/local/bin/` (ensure that is in your path)
 
 ### Installing Mendel on Debian-Based Linux
 
