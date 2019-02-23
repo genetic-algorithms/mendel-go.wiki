@@ -15,19 +15,19 @@ Mendel has been optimized to be able to simulate billions of mutations over 1000
 
 ### Installing Mendel on RPM-Based Linux
 
-Amazon Linux, Fedora, CentOS, RHEL:
+Amazon Linux:
 
-- Download the [latest rpm.gz file](../releases/latest).
+- Download the [latest rpm file](../releases/latest).
 - Copy it to the system you want to run it on.
-- `gunzip mendel-go-*.x86_64.rpm.gz`
 - `sudo yum install mendel-go-*.x86_64.rpm`
 - This will put `mendel-go` in `/usr/local/bin/` (ensure that is in your path)
 
+Support for systemd-based linux distros (Fedora, CentOS, RHEL) coming soon.
+
 ### Installing Mendel on Mac OS X
 
-- Download the [latest pkg.zip file](../releases/latest).
+- Download the [latest pkg file](../releases/latest).
 - Copy it to the system you want to run it on.
-- `unzip mendel-go-*.pkg.zip`
 - To install it, either double-click on `mendel-go-*.pkg` in Finder, or run: `sudo installer -pkg mendel-go-*.pkg -target '/Volumes/Macintosh HD'`
 - This will put `mendel-go` in `/usr/local/bin/` (ensure that is in your path)
 
@@ -37,43 +37,34 @@ Debian, Ubuntu, etc.
 
 This package can be created if there is interest. Add your +1 to this [issue](../issues/1)
 
-### Running Mendel
 
-Once Mendel is installed, for your first run, use the short case input file provided:
+### Running Mendel-go Via the Mendel Web Interface
 
-```
-mendel-go -f /usr/local/share/mendel-go/mendel-short.ini
-```
+There is a web interface for mendel-go that makes it easier to create/run jobs, and also enables you to visualization the output data. Download and install it from the [mendel-web-ui releases page](https://github.com/genetic-algorithms/mendel-web-ui/releases) for either Amazon Linux or Mac.
 
-This will produce results data files in `test/output/short/`. To view the plots of the data files, see the next section.
+Once it is installed:
+- Browse to http://0.0.0.0:8581/ (if installed locally)
+- The first time you run the web interface:
+  - In Finder, view `/var/log/mendel-web-ui/stdout.log` to see the initial/temporary admin password
+  - Login to the Mendel UI using that admin password
+  - Click on USERS and then the admin user to change the admin password to something you will remember
+  - Then click on CREATE USER to create a user for yourself
+  - Click on the person icon in the upper right, then Logout, then login with your user
+- Click on NEW JOB to run your first job and view the results
 
-### Viewing Mendel Plot Files
+### Running Mendel On a Server Without Mendel-web-ui
 
-A data visualization component is being added to Mendel. When complete, it will be automatically installed and started when you install the mendel-go package. Check back here in a few weeks.
+You can also run jobs on a system with only mendel-go installed, and then import the job output onto a system with mendel-web-ui to visualize the data:
 
-**In the mean time**, you can view the Mendel plot files using this process:
-
-- [SPC](https://github.com/whbrewer/spc) is an open source platform for running scientific programs and visualizing the output, and it supports Mendel. You can sign up for an account on the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580). Once there:
-    - Click SIGN UP, fill in the values (and remember them), and click REGISTER.
-    - Click the orange INSTALLED button, scroll down to `mendel_go` (not `mendel`), and ACTIVATE just below it.
-    - Click on the APPS button at the top.
-- At this point, you can run very small test runs (this public machine has very limited resources) by:
-    - Click on `mendel_go` in the Activated list.
-    - Fill in the desired input values. Do not set Population size greater than `1000` or Generations greater than `200`.
-    - Click CONTINUE, then EXECUTE.
-    - When the job is complete, click PLOT at the bottom to view the various plots.
-- **When you are ready to run larger jobs:**
-    - Go back to the system you installed the Mendel package on using the instructions in [Installing and Running Mendel](#installing-and-running-mendel).
-    - Copy the sample input file `/usr/local/share/mendel-go/mendel-short.ini` to a file like `~/my-mendel.ini`.
-    - Edit `~/my-mendel.ini` to have the input parameters you want for your run. (To see all of the possible input parameters and their descriptions, look at `/usr/local/share/mendel-go/mendel-defaults.ini`.)
-    - Run mendel-go with these flags: `mendel-go -f ~/my-mendel.ini -u <spc-username>` (where `<spc-username>` is the username you specified when you registered at the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580).
-    - The `-u <spc-username>` flag causes mendel-go to create a zip file of the run's data files that can be imported into SPC. (The exact location and name of the zip file created will be in the last line of output.)
-    - Copy this zip file to your laptop.
-    - Back on your laptop, browse to the [public instance of SPC](http://ec2-52-43-51-28.us-west-2.compute.amazonaws.com:8580)
-    - Click on JOBS at the top and then IMPORT ZIP.
-    - In the file chooser, navigate to your zip file and double-click on it.
-    - This will cause a new job to be added to the top of the job list. Click on that job and then click PLOT at the bottom.
-    - Click on any of the links on the right under `Available Plots` to see that plot.
+- Copy the sample input file `/usr/local/share/mendel-go/mendel-short.ini` to a file like `~/my-mendel.ini`.
+- Edit `~/my-mendel.ini` to have the input parameters you want for your run. (To see all of the possible input parameters and their descriptions, look at `/usr/local/share/mendel-go/mendel-defaults.ini`.)
+- Run mendel-go with these flags: `mendel-go -f ~/my-mendel.ini -z`
+- At the end of the run, it will produce a zip file. Copy this file to your laptop.
+- Back on your laptop, browse to the system where mendel-web-ui is installed, e.g.: http://hostname:8581/
+- Click on JOBS at the top and then IMPORT.
+- In the file chooser, navigate to your zip file and double-click on it.
+- This will cause a new job to be added to the top of the job list. Click on that job and then click PLOT at the bottom.
+- Click on any of the plot links on the left see that plot.
 
 ## Problems, Questions, Feature Requests?
 
