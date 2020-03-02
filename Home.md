@@ -20,23 +20,21 @@ Mendel has 2 component: the web user interface (mendel-web-ui) and the backend a
 Amazon Linux:
 
 - Download the latest [mendel-go rpm file](../releases/latest) and [mendel-web-ui rpm file](https://github.com/genetic-algorithms/mendel-web-ui/releases).
-- Copy the files to the system you want to run it on.
+- Copy the files to the system you want to run them on.
 - Install them: `sudo yum install mendel-go-*.x86_64.rpm mendel-web-ui-*.x86_64.rpm`
 
-Support for systemd-based linux distros (Fedora, CentOS, RHEL) coming soon.
+Support for other systemd-based linux distros (Fedora, CentOS, RHEL) coming soon.
 
 ### Installing Mendel on Mac OS X
 
-- Download the [latest pkg file](../releases/latest).
-- Copy it to the system you want to run it on.
-- To install it, either double-click on `mendel-go-*.pkg` in Finder, or run: `sudo installer -pkg mendel-go-*.pkg -target '/Volumes/Macintosh HD'`
+- Download the latest [mendel-go pkg file](../releases/latest) and [mendel-web-ui pkg file](https://github.com/genetic-algorithms/mendel-web-ui/releases).
+- Copy the files to the system you want to run them on.
+- To install `mendel-go-*.pkg`, either double-click on `mendel-go-*.pkg` in Finder, or run: `sudo installer -pkg mendel-go-*.pkg -target '/Volumes/Macintosh HD'`
 - Do the same for the `mendel-web-ui-*.pkg` in Finder, or run: `sudo installer -pkg mendel-web-ui-*.pkg -target '/Volumes/Macintosh HD'`
 
 ### Installing Mendel on Debian-Based Linux
 
-Debian, Ubuntu, etc.
-
-This package can be created if there is interest. Add your +1 to this [issue](../issues/1)
+The package for Debian and Ubuntu can be created if there is interest. Add your +1 to this [issue](../issues/1)
 
 ### Running Mendel
 
