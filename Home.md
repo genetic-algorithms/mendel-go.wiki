@@ -42,11 +42,10 @@ Once the packages are installed:
 
 - Browse to http://0.0.0.0:8581/ (if installed locally)
 - The first time you run the web interface:
-  - In Finder, view `/var/log/mendel-web-ui/stdout.log` to see the initial/temporary admin password
-  - Login to the Mendel UI using that admin password
-  - Click on USERS and then the admin user to change the admin password to something you will remember
-  - Then click on CREATE USER to create a user for yourself
-  - Click on the person icon in the upper right, then Logout, then login with your user
+  - Login to the Mendel UI using user `admin` and password `changeme!`
+  - Once logged in, change the `admin` password by clicking on `USERS` and then the `admin` user, and set the password to something you will remember.
+  - Then click on `CREATE USER` to create a user for yourself
+  - Click on the person icon in the upper right, then `Logout`, then login with your user
 - Click on NEW JOB to run your first job and view the results
 
 ### Running Mendel On a Server Without Mendel-web-ui
